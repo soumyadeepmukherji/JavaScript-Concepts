@@ -38,3 +38,32 @@ console.log(name); // John
 console.log(age); // 30
 console.log(PI); // 3.14
 
+
+// ===============================================================================================
+let myname = 'srikanth'
+const myage = 26
+var mycity = 'bangluru'
+
+// reassinging
+myname = 'rahul'
+mycity = 'Mumbai'
+console.log('name : ',myname,'city : ',mycity) // name :  rahul city :  Mumbai
+
+//myage = 30
+//console.log('Age : ',myage) // TypeError: Assignment to constant variable.
+/* Var and let can be reassigned but const can't */
+
+const item = {product: 'laptop',price: '$30'}
+item.price = '$50'
+console.log('Item : ',item)
+/* const prevent reassignment of variable binding. It doesn't make the refferenced object immutable */
+
+if(true){
+    var a = 'abc'
+    let b = '123'
+    const c = 'xyz'
+}
+console.log('var => ',a) // abc
+// console.log('let => ',b)
+// console.log('const =>',c)
+/* So let and const are block-scope they can't be accessed outside the block scope */
