@@ -94,7 +94,6 @@ console.log(0 || 10); // 10
 console.log(0 ?? 10); // 0
 ```
 | Operator | Uses fallback when |
-
 | || | Value is falsy |
 | ?? | Value is null or undefined |
 
