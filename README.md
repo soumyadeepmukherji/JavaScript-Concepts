@@ -59,6 +59,7 @@ Values are categorized into:
 - Falsy: Behave like false.
 
 ** Falsy Value : false, 0, -0, 0n, "", null, undefine, NaN
+
 ** Empty array [] and empty object {} are truthy in JavaScript. They are not falsy just because they contain no data.
 
 ``` 
@@ -83,3 +84,17 @@ console.log(null === undefined); // false
 console.log(Boolean("false")); // true
 
 ```
+
+## Short-circuit evaluation
+- && returns the first falsy operand, or the last operand if all are truthy.
+- || returns the first truthy operand, or the last operand if all are falsy.
+
+```
+console.log(0 || 10); // 10
+console.log(0 ?? 10); // 0
+```
+| Operator | Uses fallback when |
+|---|---|
+| || | Value is falsy |
+| ?? | Value is null or undefined |
+
