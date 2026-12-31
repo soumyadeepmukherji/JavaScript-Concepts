@@ -26,3 +26,23 @@ Javascript process the variable declaration before executing the code.
 
 ## TDZ Temporal Dead Zone
 The period between entering a scope and initializing a let & const declaration, During which accessing that variable throws a RefferenceError
+
+## JavaScript Data Types
+Data Type defines the kind of value a variable holds
+Javascript automatically determines the type of value - this is called Dynamic typing
+
+JavaScript have 2 Data Types :
+
+1. Primitive Types
+- String
+- number
+- boolean
+- undefine
+- null
+- BigInt
+- Symbol
+
+2. Non-Primitive / Reference Types
+- Array
+- Object
+- Funtion
