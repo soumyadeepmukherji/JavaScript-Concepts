@@ -46,3 +46,40 @@ JavaScript have 2 Data Types :
 - Array
 - Object
 - Funtion
+
+## Type Conversion
+Changing value form one data type to another
+
+JavaScript has two types of conversion:
+1. Explicit Type Conversion
+2. Implicit Type Conversion (Type Coercion)
+
+Values are categorized into:
+- Truthy: Behave like true.
+- Falsy: Behave like false.
+
+** Falsy Value : false, 0, -0, 0n, "", null, undefine, NaN
+** Empty array [] and empty object {} are truthy in JavaScript. They are not falsy just because they contain no data.
+
+``` 
+console.log("5" + 2); // "52"
+
+console.log("5" - 2); // 3
+
+console.log("5" * "2"); // 10
+
+console.log(true + true); // 2
+
+console.log([] + []); // ""
+
+console.log([] + {}); // "[object Object]"
+
+console.log({} + []); // "[object Object]"
+
+console.log(null == undefined); // true
+
+console.log(null === undefined); // false
+
+console.log(Boolean("false")); // true
+
+```
